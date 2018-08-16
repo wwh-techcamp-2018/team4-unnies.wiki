@@ -64,14 +64,14 @@
 
 # 1차 Domain 설계 (1차)
 
-![](https://drive.google.com/open?id=1fBm_CiKcAaE01aE2xADnKajsV8VoFyOa)
+![fuck 이미지 안올라감](https://lh3.google.com/u/0/d/1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU=w2880-h1564-iv1)
 
 
 
 
 
 # 1차 ERD 설계 (Field 생략)
-![](https://drive.google.com/open?id=1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU)
+![fuck 이미지 안올라감](https://drive.google.com/open?id=1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU)
 
 
 
@@ -83,3 +83,18 @@
 3. 역할 수행
 
 
+# 2018.08.16 데일리 미팅
+
+- **진행사항 보고**
+  - **혁진님**, **석윤님** : 
+    - 로그인 회원가입 백엔드 구현 완료
+    - 백엔드에서 Error 메시지를  어떻게 반환 할지 논의 (Field name & Error message)
+      - 민성님 : 수홍님 배민찬 cart 코드 참고 RestResponse 에서 에러를 담고 JsonInclude로 null 값 처리 한다.(수용)
+    - 디자인 논의 
+      - 레이아웃 디자인은 이번주 논의 사항은 아니고 레퍼런스를 찾아서 슬랙에 공유하는 형태로 
+
+> **건의사항** : 데일리 미팅은 각자 1분씩 짧게 이야기하고 논의 사항이 있다 싶으면 그 다음에 길게 논의하자.
+
+- **홍팀장님** : 수요일에 CI 추가 작업 한 것은 없다. AWS에서 VPC랑 subnet 이야기 한거 포비랑 이야기를 나눴는데 CI를 경험해보는게 목표라고 하셨다. -> VPC 적용 안해도 된다.(확정)
+- **민성님** : 수요일에 진행안했고, 오늘 성열님이랑 이슈 우선순위 정해서 하나씩 쳐내겠다. 저희가 가진 이슈를 절반이상 수행하는걸 목표로 하겠습니다. 
+- **성열님** : 열심히 공부했다. 민성님 말대로 오늘 열심히 이슈처리를 해야겠다.
