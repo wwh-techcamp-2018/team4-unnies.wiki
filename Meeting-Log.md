@@ -56,14 +56,14 @@
 
 # 1차 Domain 설계 (1차)
 
-![](/Users/woowatechcamp_9/Documents/Domain.png)
+![](https://drive.google.com/open?id=1fBm_CiKcAaE01aE2xADnKajsV8VoFyOa)
 
 
 
 
 
 # 1차 ERD 설계 (Field 생략)
-![](/Users/woowatechcamp_9/Downloads/%E1%84%87%E1%85%A2%E1%84%86%E1%85%B5%E1%86%AB%E1%84%82%E1%85%A1%E1%84%82%E1%85%AE%E1%86%B7%E1%84%8E%E1%85%A1%E1%86%ABERD%20(1).png)
+![](https://drive.google.com/open?id=1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU)
 
 
 
