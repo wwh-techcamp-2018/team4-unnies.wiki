@@ -67,14 +67,14 @@
 
 # 1차 Domain 설계 (1차)
 
-![fuck 이미지 안올라감](https://lh3.google.com/u/0/d/1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU=w2880-h1564-iv1)
+![이미지 안올라감](https://lh3.google.com/u/0/d/1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU=w2880-h1564-iv1)
 
 
 
 
 
 # 1차 ERD 설계 (Field 생략)
-![fuck 이미지 안올라감](https://drive.google.com/open?id=1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU)
+![이미지 안올라감](https://drive.google.com/open?id=1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU)
 
 
 
