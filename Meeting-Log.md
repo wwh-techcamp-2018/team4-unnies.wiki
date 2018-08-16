@@ -2,7 +2,7 @@
 
 생각보다 개발할 수 있는 시간이 얼마 없다.
 
-오늘 회의 목표
+### 오늘 회의 목표
 
 - 기획에 포비 피드백 반영
 - 팀장 선출 
@@ -30,7 +30,7 @@
 
 
 
-이번주 목표 및 할일(Github Issues)
+### 이번주 목표 및 할일(Github Issues)
 
 - ERD/Domain 설계
 - API 설계
@@ -48,27 +48,27 @@
 
 할일 정리 : 페어별로 기능을 나눴으니까 페어별로 세부 Todo를 생각해온다. 다 같이 모여서 서로 리뷰를 해주면서 프로젝트에 대한 큰 그림을 맞추고, 스프린트 단위로 Project를 생성한다. 그 Project에 Todo 리스트를 상세하게 작성하고, Issue로 등록한다. 그리고 Branch는 feaure-card 형식으로 통일한다. 내일 오전까지 개발 들어가기 전 상태를 목표로 하자. 그리고 오후부터 개발을 하자.
 
-CSS FrameWork 필요한가? 필요하다면 어떤 기준으로 선정?
+> CSS FrameWork 필요한가? 필요하다면 어떤 기준으로 선정?
 
 : 결론 -> 배민찬을 갖다 쓰기보다는 BootStrap을 사용하자
 
 
 
-1차 Domain 설계 (1차)
+# 1차 Domain 설계 (1차)
+
+![](/Users/woowatechcamp_9/Documents/Domain.png)
 
 
 
 
 
-
-
-1차 ERD 설계 (Field 생략)
-
+# 1차 ERD 설계 (Field 생략)
+![](/Users/woowatechcamp_9/Downloads/%E1%84%87%E1%85%A2%E1%84%86%E1%85%B5%E1%86%AB%E1%84%82%E1%85%A1%E1%84%82%E1%85%AE%E1%86%B7%E1%84%8E%E1%85%A1%E1%86%ABERD%20(1).png)
 
 
 
 
-내일 할일
+# 내일 할일
 
 1. 각자 맡은 부분에 대한 API 설계, 상세 Todo 정리
 2. 팀 공유 의사결정
