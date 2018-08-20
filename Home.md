@@ -19,7 +19,7 @@
       : Sprint 단위로 (1주) 쪼개자
 
 
-# 언니쓰 Convention
+# Code Convention
 ## Java
 
 > [nextstep.camp](https://nextstep.camp)의 내용을 바탕으로 작성했습니다.
