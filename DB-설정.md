@@ -11,11 +11,40 @@ DB 식별자 : team4-unnies
 
 https://dev.mysql.com/downloads/mysql/5.7.html#downloads
 
-(2) 설치하면 임시로 발급된 비밀번호는 반드시 기억해두자 (비밀번호 재설정시 필요)
+(2) 설치하면 임시로 발급되는 비밀번호는 반드시 기억해두자 (비밀번호 재설정시 필요)
 
-(3) 아래 링크를 통해 비밀번호를 재설정
+(3) 아래 링크를 따라 비밀번호 재설정
 
 http://googry.tistory.com/31
 
+(4) utf-8 설정
+
+`$ sudo -i`
+
+`$ vi /etc/mysql/my.cnf #에디터 열리면 아래 내용 붙여넣기`
+
+```
+# for utf8 characterset
+[client]
+default-character-set = utf8
+
+[mysqld]
+init_connect = SET collation_connection = utf8_general_ci
+init_connect = SET NAMES utf8
+character-set-server = utf8
+collation-server = utf8_general_ci
+
+[mysqldump]
+default-character-set = utf8
+
+[mysql]
+default-character-set = utf8
+```
+
+`esc 누르고 :wq`
+
+`$ mysql -p #root 비밀번호 입력`
+
+`> status #출력된 결과에서 characterset: utf-8 확인`
 
 [아직 작성중...]
