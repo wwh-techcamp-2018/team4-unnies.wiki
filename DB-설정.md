@@ -64,6 +64,6 @@ User 추가 : Users 버튼 통해서 계정 추가(username, password) + 권한(
 
 확인할 부분: DB에 접속이 잘 되는지, Entity에 해당하는 table이 정상적으로 생성됐는지, import.sql 쿼리문이 실행됐는지
 
-DB 설정 관련해서 application.yml 파일을 참고한다.
+서버에서 DB 설정 관련해서 application.yml 파일을 참고한다.
 
 GUI 환경이 필요하다면 Sequel Pro나 MySQL Workbranch를 활용한다.
