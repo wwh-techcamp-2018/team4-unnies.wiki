@@ -58,7 +58,7 @@ name | host | username | password
 
 User 추가 : Users 버튼 통해서 계정 추가(username, password) + 권한(PRIVILEGES) 설정
 
-계정 정보는 application.yml 파일에서 spring.datasource.username/password를 참고한다.
+추가할 계정 정보는 application.yml 파일에서 spring.datasource.username/password를 참고한다.
 
 ### (6) 로컬에서 서버를 실행한 후 Hibernate 로그를 확인한다.
 
