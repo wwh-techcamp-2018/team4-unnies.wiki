@@ -56,9 +56,9 @@ name | host | username | password
 --- | --- | --- | ---
 연결정보이름 | localhost | root | (root비번)
 
-User 추가 - Users 버튼 통해서 unnies 계정 추가(username, password) + 권한(PRIVILEGES) 설정
+User 추가 : Users 버튼 통해서 unnies 계정 추가(username, password) + 권한(PRIVILEGES) 설정
 
-다른 계정명으로 사용하고 싶다면 application.yml 파일에서 spring.datasource.username/password를 수정한다.
+다른 계정명으로 사용하고 싶다면 application.yml 파일에서 spring.datasource.username/password를 참고해서 수정한다.
 
 
 
