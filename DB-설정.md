@@ -48,25 +48,21 @@ default-character-set = utf8
 
 `esc 누르고 :wq`
 
-`# mysql -p`
+`# mysql -p //명령 실행 후 db root 계정 pw 입력`
 
 `> status //출력된 결과에서 characterset: utf-8 확인`
 
-### (5) root 계정을 통해 사용자 추가
+### (5) DB 생성, 사용자 생성 및 권한 부여
 
-Sequel Pro 실행 후 DB접속
+````> CREATE DATABASE IF NOT EXISTS `baemin-nanumchan` CHARACTER SET utf8 COLLATE utf8_general_ci; //DB 생성````
 
-name | host | username | password
---- | --- | --- | ---
-연결정보이름 | localhost | root | (root비번)
+`> CREATE USER 'unnies'@'%' IDENTIFIED BY 'unnies'; //새로운 유저 생성`
 
-추가할 계정 정보는 application.yml 파일에서 spring.profiles(development) datasource.username/password를 참고한다.
-
-User 추가 : Users 버튼 통해서 새로운 계정 추가(username, password) + 권한(PRIVILEGES) 설정
+````> GRANT ALL PRIVILEGES ON `baemin-nanumchan`.* TO `unnies`@`%`; FLUSH PRIVILEGES; //새로운 유저에게 생성한 DB에 대한 권한 부여````
 
 ### (6) 로컬에서 서버를 실행한 후 Hibernate 로그를 확인한다.
 
-확인할 부분: DB에 접속이 잘 되는지, Entity에 해당하는 table이 정상적으로 생성됐는지, import.sql 쿼리문이 실행됐는지
+확인할 부분: DB에 접속이 잘 되는지, Entity에 해당하는 table이 생성됐는지, import.sql 쿼리문이 실행됐는지
 
 서버에서 DB 설정 관련해서 application.yml 파일을 참고한다.
 
