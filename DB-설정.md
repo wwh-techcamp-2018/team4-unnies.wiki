@@ -55,11 +55,18 @@ default-character-set = utf8
 
 ### (5) DB 생성, 사용자 생성 및 권한 부여
 
-````> CREATE DATABASE IF NOT EXISTS `baemin-nanumchan` CHARACTER SET utf8 COLLATE utf8_general_ci; //DB 생성````
+```mysql
+-- DB 생성
+CREATE DATABASE IF NOT EXISTS `baemin-nanumchan` CHARACTER SET utf8 COLLATE utf8_general_ci;
 
-`> CREATE USER 'unnies'@'%' IDENTIFIED BY 'unnies'; //새로운 유저 생성`
+-- 새로운 user 생성
+CREATE USER 'unnies'@'%' IDENTIFIED BY 'unnies';
 
-````> GRANT ALL PRIVILEGES ON `baemin-nanumchan`.* TO `unnies`@`%`; FLUSH PRIVILEGES; //새로운 유저에게 생성한 DB에 대한 권한 부여````
+-- 새로운 유저에게 생성한 DB에 대한 권한 부여
+GRANT ALL PRIVILEGES ON `baemin-nanumchan`.* TO `unnies`@`%`;
+
+FLUSH PRIVILEGES;
+```
 
 ### (6) 로컬에서 서버를 실행한 후 Hibernate 로그를 확인한다.
 
