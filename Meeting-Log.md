@@ -67,7 +67,7 @@
 
 # 1차 Domain 설계 (1차)
 
-![이미지 안올라감](![](/images/Domain.png))
+[[images/Domain.png]]
 
 
 
