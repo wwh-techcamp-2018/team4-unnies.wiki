@@ -67,7 +67,7 @@
 
 # 1차 Domain 설계 (1차)
 
-![이미지 안올라감](https://lh3.google.com/u/0/d/1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU=w2880-h1564-iv1)
+![이미지 안올라감](![](/images/Domain.png))
 
 
 
