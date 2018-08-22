@@ -20,9 +20,13 @@ http://googry.tistory.com/31
 
 ### (4) DB character-set을 utf-8로 설정
 
+`$ source .bash_profile`
+
 `$ sudo -i`
 
-`$ vi /etc/mysql/my.cnf #에디터 열리면 아래 내용 붙여넣기`
+`# mkdir /etc/mysql`
+
+`# vi /etc/mysql/my.cnf //에디터 열리면 아래 내용 붙여넣기`
 
 ```
 # for utf8 characterset
@@ -44,9 +48,9 @@ default-character-set = utf8
 
 `esc 누르고 :wq`
 
-`$ mysql -p`
+`# mysql -p`
 
-`> status #출력된 결과에서 characterset: utf-8 확인`
+`> status //출력된 결과에서 characterset: utf-8 확인`
 
 ### (5) root 계정을 통해 사용자 추가
 
@@ -56,9 +60,9 @@ name | host | username | password
 --- | --- | --- | ---
 연결정보이름 | localhost | root | (root비번)
 
-User 추가 : Users 버튼 통해서 계정 추가(username, password) + 권한(PRIVILEGES) 설정
+추가할 계정 정보는 application.yml 파일에서 spring.profiles(development) datasource.username/password를 참고한다.
 
-추가할 계정 정보는 application.yml 파일에서 spring.datasource.username/password를 참고한다.
+User 추가 : Users 버튼 통해서 새로운 계정 추가(username, password) + 권한(PRIVILEGES) 설정
 
 ### (6) 로컬에서 서버를 실행한 후 Hibernate 로그를 확인한다.
 
