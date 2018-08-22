@@ -1,3 +1,6 @@
+#Flyway 란 무엇인가?
+* (링크)[https://www.popit.kr/%EB%82%98%EB%A7%8C-%EB%AA%A8%EB%A5%B4%EA%B3%A0-%EC%9E%88%EB%8D%98-flyway-db-%EB%A7%88%EC%9D%B4%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%85%98-tool/]
+---
 # Flyway를 위한 SQL 작성법
 1. `@Entity` 업데이트 후 서버 실행해서 테이블 골격 생성 
 2. **MySQL Workbench**에서 생성된 테이블을 전체 선택한 뒤 우클릭
