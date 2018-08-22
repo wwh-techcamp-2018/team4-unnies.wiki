@@ -74,7 +74,7 @@
 
 
 # 1차 ERD 설계 (Field 생략)
-![이미지 안올라감](https://drive.google.com/open?id=1sEqQ8MD7ZoV2n2F6bLtzprsFu_5L69lU)
+[[images/ERD.png]]
 
 
 
