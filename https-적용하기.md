@@ -12,19 +12,50 @@
 
 그러나 실제 배포 환경에서 테스트 중 `navigator.geolocation.getCurrentPosition()`으로 위치정보를 가져올 수 없는 문제가 발생했습니다.
 
-![warning_http_getPosition](https://user-images.githubusercontent.com/22931598/44593108-7cf81e00-a7fd-11e8-8f7e-5a693d206332.png)
+![warning http getPosition](https://user-images.githubusercontent.com/22931598/44593108-7cf81e00-a7fd-11e8-8f7e-5a693d206332.png)
 
 _[관련 링크](https://medium.com/witinweb/http-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-%EC%82%AC%EC%9A%A9%EC%8B%9C-html5-geolocation-api-%EB%93%B1-%EC%9C%84%EC%B9%98%EC%A0%95%EB%B3%B4-%EC%82%AC%EC%9A%A9%EC%A0%9C%ED%95%9C%EC%97%90-%EB%8C%80%ED%95%98%EC%97%AC-e024772cc280)_
 
 물론 사용자가 직접 주소를 입력하거나 마커를 이동해서 위치를 지정할 수도 있는데요, 조금 더 편리한 UX를 제공하기 위해 넣은 기능이다보니 디테일(은 덤이고 사실은 보안이 생명이죠!!)을 살리고자 https를 적용하게 되었습니다.
 
-## Domain 구입
+<br>
 
-## Route 53
+## AWS - Elastic IPs & Route 53 & Certificate Manager & Elastic Load Balancer
 
-## AWS Certificate Manager
+https를 적용하기에 앞서 GoDaddy에서 서비스 이름을 딴 도메인을 구입해서 네임 서버를 아마존으로 변경해줬습니다.
 
-## Elastic Load Balancer
+그 이유는 한 곳에서 인프라 자원을 관리하기 위함인데요, 덕분에 인증서도 Certificate Manager에서 클릭 한 번으로 발급받을 수 있게 됩니다.
+
+네임 서버를 변경하기 위해서는 도메인을 구입한 곳에서 변경할 수 있습니다.
+
+1. 먼저 Route 53에서 Hosted Zone을 등록합니다.
+
+![Route 53 hosted zone](https://user-images.githubusercontent.com/22931598/44595914-7a012b80-a805-11e8-9289-7e4b720da9e7.png)
+
+2. 클릭 후 Type NS에 들어있는 네임 서버 주소들을 도메인을 구입한 곳에 복사합니다.
+
+저 같은 경우는 GoDaddy에서 도메인 구입해서 아래와 같이 AWS의 네임 서버를 등록했습니다. 단, 변경이 끝난 후 적용되기까지 시간이 걸릴 수 있습니다.
+
+![GoDaddy name server](https://user-images.githubusercontent.com/22931598/44595742-00693d80-a805-11e8-944d-b209e741c0f5.png)
+
+3. 다시 Route 53으로 돌아와서 A 레코드를 설정해줍니다.
+
+![a record](https://user-images.githubusercontent.com/22931598/44596278-8fc32080-a806-11e8-8a75-4ecc504a2387.png)
+
+Name의 빈 칸은 그대로 두시고, Value 부분에 서버의 IP주소를 입력해줍니다.
+
+그 전에 EC2 인스턴스는 재부팅을 할 경우 IP주소가 변경된다는 것을 알고 계실텐데요, 이를 막기 위해 Elastic IPs에서 제공하는 고정 IP를 할당받습니다.
+
+그리고 EIP 주소를 A 레코드의 Value로 넣어주면 도메인 등록이 완료됩니다.
+
+4. 등록 후 Certificate Manager 서비스로 이동합니다.
+
+인증서 요청 -> 공인 인증서 요청(~응? 그게 아닙니다~)을 누르고 이동하면 도메인 이름 추가 폼이 나옵니다.
+
+그리고 아래와 같이 도메인을 연결해주세요. 물론 목적에 따라 일부 이름만 등록할 수도 있습니다.
+
+![domain name add](https://user-images.githubusercontent.com/22931598/44596584-ae75e700-a807-11e8-9afa-2006e48580f1.png)
+
 
 ## Forward
 
