@@ -56,6 +56,19 @@ Name의 빈 칸은 그대로 두시고, Value 부분에 서버의 IP주소를 �
 
 ![domain name add](https://user-images.githubusercontent.com/22931598/44596584-ae75e700-a807-11e8-9afa-2006e48580f1.png)
 
+다음 단계로 넘어가면 인증 방법을 선택할 수 있는데요, DNS 검증을 선택하시면 됩니다.
+
+여기서 Route 53을 사용하는 장점이 나오는데..!! 
+
+![domain check](https://user-images.githubusercontent.com/22931598/44596758-660af900-a808-11e8-8ac5-9456f49c7c7c.png)
+
+이렇게 클릭 한 번으로 신청을 완료할 수 있습니다.
+
+신청이 완료되면 다음과 같은 화면을 볼 수 있습니다. 이제 서버에 붙이기만 하면 돼요!
+
+![certificate complete](https://user-images.githubusercontent.com/22931598/44596759-66a38f80-a808-11e8-84cf-ff8a5b2b4f54.png)
+
+
 
 ## Forward
 
