@@ -28,17 +28,23 @@ https를 적용하기에 앞서 GoDaddy에서 서비스 이름을 딴 도메인�
 
 네임 서버를 변경하기 위해서는 도메인을 구입한 곳에서 변경할 수 있습니다.
 
-1. 먼저 Route 53에서 Hosted Zone을 등록합니다.
+<br>
+
+#### 1. 먼저 Route 53에서 Hosted Zone을 등록합니다.
 
 ![Route 53 hosted zone](https://user-images.githubusercontent.com/22931598/44595914-7a012b80-a805-11e8-9289-7e4b720da9e7.png)
 
-2. 클릭 후 Type NS에 들어있는 네임 서버 주소들을 도메인을 구입한 곳에 복사합니다.
+<br>
+
+#### 2. 클릭 후 Type NS에 들어있는 네임 서버 주소들을 도메인을 구입한 곳에 복사합니다.
 
 저 같은 경우는 GoDaddy에서 도메인 구입해서 아래와 같이 AWS의 네임 서버를 등록했습니다. 단, 변경이 끝난 후 적용되기까지 시간이 걸릴 수 있습니다.
 
 ![GoDaddy name server](https://user-images.githubusercontent.com/22931598/44595742-00693d80-a805-11e8-944d-b209e741c0f5.png)
 
-3. 다시 Route 53으로 돌아와서 A 레코드를 설정해줍니다.
+<br>
+
+#### 3. 다시 Route 53으로 돌아와서 A 레코드를 설정해줍니다.
 
 ![a record](https://user-images.githubusercontent.com/22931598/44596278-8fc32080-a806-11e8-8a75-4ecc504a2387.png)
 
@@ -48,7 +54,9 @@ Name의 빈 칸은 그대로 두시고, Value 부분에 서버의 IP주소를 �
 
 그리고 EIP 주소를 A 레코드의 Value로 넣어주면 도메인 등록이 완료됩니다.
 
-4. 등록 후 Certificate Manager 서비스로 이동합니다.
+<br>
+
+#### 4. 등록 후 Certificate Manager 서비스로 이동합니다.
 
 인증서 요청 -> 공인 인증서 요청(~응? 그게 아닙니다~)을 누르고 이동하면 도메인 이름 추가 폼이 나옵니다.
 
@@ -67,8 +75,6 @@ Name의 빈 칸은 그대로 두시고, Value 부분에 서버의 IP주소를 �
 신청이 완료되면 다음과 같은 화면을 볼 수 있습니다. 이제 서버에 붙이기만 하면 돼요!
 
 ![certificate complete](https://user-images.githubusercontent.com/22931598/44596759-66a38f80-a808-11e8-84cf-ff8a5b2b4f54.png)
-
-
 
 ## Forward
 
